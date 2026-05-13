@@ -1,0 +1,17 @@
+{
+  "Ben Graham": {
+    "description": "Ben Graham is considered to be the father of value investing and Warren Buffet's guru. His focus was on value stocks - companies who were trading far below the value of their assets. Graham said investors should analyse a company's financials and come up with an intrinsic value and buy it only when it's trading below the intrinsic value. The best stocks of this nature are those that trade at least a third below their net current assets (current assets - current liabilities)."
+  },
+  "Joel Greenblatt": {
+    "description": "Joel Greenblatt is an adjunct professor at the Columbia University Graduate School of Business in New York, and the founder of Gotham capital, a hedge fund which returned an incredible 40 per cent to investors every year for 20 years. Known for books like 'You Can Be a Stock Market Genius: Uncover the Secret Hiding Places of Stock Market Profits' and 'The Little Book That Beats the Market', his method combines companies with high earnings yield and those with high return on invested capital (RoIC).In the Indian context, to begin with, we have included companies with over 20 per cent return on capital employed (RoCE) in each of the last five years. The selected companies are ranked on the basis of earnings yield, followed by RoCE. The top 30 stocks are selected on the basis of combined ranking."
+  },
+  "John Neff": {
+    "description": "John Neff"
+  },
+  "Peter Lynch": {
+    "description": "Peter Lynch"
+  },
+  "Walter Schloss": {
+    "description": "Walter Schloss"
+  }
+}

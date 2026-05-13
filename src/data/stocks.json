@@ -1,0 +1,2375 @@
+[
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Bombay Dyeing And Manufacturing Company Ltd.",
+    "isin": "INE032A01023",
+    "bseCode": 500020,
+    "nseCode": "BOMDYEING",
+    "sector": "Consumer Discretionary",
+    "industry": "Synthetic Fabrics",
+    "price": 136.9,
+    "change1d": 6.786271,
+    "low52w": 92,
+    "high52w": 196.75,
+    "low3y": 78.7,
+    "high3y": 256.4,
+    "low5y": 53.25,
+    "high5y": 256.4,
+    "lowAllTime": 6.1,
+    "highAllTime": 321.9,
+    "mcap": 2648.8100925,
+    "ev": 2005.3800925
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Cigniti Technologies Ltd.",
+    "isin": "INE675C01017",
+    "bseCode": 534758,
+    "nseCode": "CIGNITITEC",
+    "sector": "Technology",
+    "industry": "IT Services & Consulting",
+    "price": 1278.6,
+    "change1d": 0.305954,
+    "low52w": 996.5,
+    "high52w": 1929.5,
+    "low3y": 757.65,
+    "high3y": 1980.75,
+    "low5y": 334.65,
+    "high5y": 1980.75,
+    "lowAllTime": 4.47,
+    "highAllTime": 1980.75,
+    "mcap": 3509.895780985,
+    "ev": 3109.520080985
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "CMS Info Systems Ltd.",
+    "isin": "INE925R01014",
+    "bseCode": 543441,
+    "nseCode": "CMSINFO",
+    "sector": "Industrials",
+    "industry": "Other Business Services",
+    "price": 289.75,
+    "change1d": -0.480852,
+    "low52w": 261.9,
+    "high52w": 541.15,
+    "low3y": 261.9,
+    "high3y": 616.5,
+    "lowAllTime": 210.4,
+    "highAllTime": 616.5,
+    "mcap": 4785.190129165,
+    "ev": 3998.732129165
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "DAM Capital Advisors Ltd",
+    "isin": "INE284H01025",
+    "bseCode": 544316,
+    "nseCode": "DAMCAPITAL",
+    "sector": "Financial",
+    "industry": "Investment Banking",
+    "price": 163.4,
+    "change1d": 1.800511,
+    "low52w": 119.22,
+    "high52w": 303.5,
+    "lowAllTime": 119.22,
+    "highAllTime": 456.9,
+    "mcap": 1133.80344,
+    "ev": 916.31344
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "D.B. Corp Ltd.",
+    "isin": "INE950I01011",
+    "bseCode": 533151,
+    "nseCode": "DBCORP",
+    "sector": "Industrials",
+    "industry": "Advertising & Marketing - Diversified",
+    "price": 228.36,
+    "change1d": 1.20546,
+    "low52w": 184.51,
+    "high52w": 291.85,
+    "low3y": 113.65,
+    "high3y": 405,
+    "low5y": 72.55,
+    "high5y": 405,
+    "lowAllTime": 58,
+    "highAllTime": 447.85,
+    "mcap": 4035.48776464,
+    "ev": 3025.54976464
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "EMS Ltd",
+    "isin": "INE0OV601013",
+    "bseCode": 543983,
+    "nseCode": "EMSLIMITED",
+    "sector": "Industrials",
+    "industry": "Construction & Engineering - Diversified",
+    "price": 368.85,
+    "change1d": 0.668668,
+    "low52w": 256.05,
+    "high52w": 682.85,
+    "lowAllTime": 211,
+    "highAllTime": 1016.85,
+    "mcap": 2038.53592497,
+    "ev": 1962.79232497
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Enviro Infra Engineers Ltd",
+    "isin": "INE0LLY01014",
+    "bseCode": 544290,
+    "nseCode": "EIEL",
+    "sector": "Industrials",
+    "industry": "Water & Sewage Construction",
+    "price": 219.7,
+    "change1d": 3.931123,
+    "low52w": 134.71,
+    "high52w": 306.4,
+    "lowAllTime": 134.71,
+    "highAllTime": 392,
+    "mcap": 3709.82655,
+    "ev": 3378.48225
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Godawari Power And Ispat Ltd.",
+    "isin": "INE177H01039",
+    "bseCode": 532734,
+    "nseCode": "GPIL",
+    "sector": "Materials",
+    "industry": "Aluminium Products",
+    "price": 304.55,
+    "change1d": -0.016415,
+    "low52w": 170.1,
+    "high52w": 312.75,
+    "low3y": 71.02,
+    "high3y": 313,
+    "low5y": 37.9425,
+    "high5y": 313,
+    "lowAllTime": 1.9475,
+    "highAllTime": 313,
+    "mcap": 20487.86758905,
+    "ev": 20102.13178905
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "The Great Eastern Shipping Company Ltd.",
+    "isin": "INE017A01032",
+    "bseCode": 500620,
+    "nseCode": "GESHIP",
+    "sector": "Energy & Utilities",
+    "industry": "Oil & Gas Transportation",
+    "price": 1564.9,
+    "change1d": -0.647578,
+    "low52w": 845,
+    "high52w": 1600,
+    "low3y": 649.45,
+    "high3y": 1600,
+    "low5y": 265,
+    "high5y": 1600,
+    "lowAllTime": 13.6,
+    "highAllTime": 1600,
+    "mcap": 22502.95991682,
+    "ev": 16642.66991682
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Indo Borax & Chemicals Ltd.",
+    "isin": "INE803D01021",
+    "bseCode": 524342,
+    "nseCode": "INDOBORAX",
+    "sector": "Materials",
+    "industry": "Commodity Chemicals - Diversified",
+    "price": 264,
+    "change1d": -3.473492,
+    "low52w": 174.1,
+    "high52w": 301.85,
+    "low3y": 117.65,
+    "high3y": 302,
+    "low5y": 76,
+    "high5y": 302,
+    "lowAllTime": 0.1,
+    "highAllTime": 302,
+    "mcap": 876.53835,
+    "ev": 791.61515
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "International Conveyors Ltd.",
+    "isin": "INE575C01027",
+    "bseCode": 509709,
+    "nseCode": "INTLCONV",
+    "sector": "Industrials",
+    "industry": "Industrial Machinery",
+    "price": 82.35,
+    "change1d": 0.328947,
+    "low52w": 60,
+    "high52w": 114.54,
+    "low3y": 52.1,
+    "high3y": 124.79,
+    "low5y": 36,
+    "high5y": 124.79,
+    "lowAllTime": 1.2175,
+    "highAllTime": 124.79,
+    "mcap": 523.195543,
+    "ev": 325.864043
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Jyoti Resins & Adhesives Ltd.",
+    "isin": "INE577D01013",
+    "bseCode": 514448,
+    "sector": "Materials",
+    "industry": "Adhesives",
+    "price": 960,
+    "change1d": 11.452952,
+    "low52w": 700,
+    "high52w": 1570,
+    "low3y": 700,
+    "high3y": 1780.05,
+    "low5y": 200,
+    "high5y": 1818.45,
+    "lowAllTime": 0.1,
+    "highAllTime": 1818.45,
+    "mcap": 1033.62,
+    "ev": 879.134
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Kamdhenu Ltd.",
+    "isin": "INE390H01020",
+    "bseCode": 532741,
+    "nseCode": "KAMDHENU",
+    "sector": "Materials",
+    "industry": "Iron & Steel",
+    "price": 24.69,
+    "change1d": 1.437962,
+    "low52w": 16.15,
+    "high52w": 35.95,
+    "low3y": 16.15,
+    "high3y": 67.3,
+    "low5y": 7.385565,
+    "high5y": 67.3,
+    "lowAllTime": 0.512193,
+    "highAllTime": 67.3,
+    "mcap": 686.948871,
+    "ev": 480.999271
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Kothari Petrochemicals Ltd.",
+    "isin": "INE720A01015",
+    "bseCode": 532096,
+    "nseCode": "KOTHARIPET",
+    "sector": "Materials",
+    "industry": "Diversified Chemicals",
+    "price": 135.2,
+    "change1d": 1.016139,
+    "low52w": 94.75,
+    "high52w": 191.95,
+    "mcap": 787.6002176,
+    "ev": 756.4207176
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Kross Ltd",
+    "isin": "INE0O6601022",
+    "bseCode": 544253,
+    "nseCode": "KROSS",
+    "sector": "Consumer Discretionary",
+    "industry": "Auto Ancillaries",
+    "price": 218.75,
+    "change1d": 12.064549,
+    "low52w": 150.52,
+    "high52w": 237.6,
+    "lowAllTime": 131.15,
+    "highAllTime": 271,
+    "mcap": 1260.19155877,
+    "ev": 1207.43855877
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Maharashtra Seamless Ltd.",
+    "isin": "INE271B01025",
+    "bseCode": 500265,
+    "nseCode": "MAHSEAMLES",
+    "sector": "Industrials",
+    "industry": "Steel Tubes & Pipes",
+    "price": 647.7,
+    "change1d": 2.322275,
+    "low52w": 500.7,
+    "high52w": 773.8,
+    "low3y": 406.25,
+    "high3y": 1099.05,
+    "low5y": 140.125,
+    "high5y": 1099.05,
+    "lowAllTime": 4.975,
+    "highAllTime": 1099.05,
+    "mcap": 8473.44270022,
+    "ev": 6226.99270022
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Maithan Alloys Ltd.",
+    "isin": "INE683C01011",
+    "bseCode": 590078,
+    "nseCode": "MAITHANALL",
+    "sector": "Materials",
+    "industry": "Ferro Alloys",
+    "price": 1010.6,
+    "change1d": 1.67002,
+    "low52w": 831.2,
+    "high52w": 1264,
+    "low3y": 830.1,
+    "high3y": 1359,
+    "low5y": 740.25,
+    "high5y": 1595.9,
+    "lowAllTime": 16.916667,
+    "highAllTime": 1595.9,
+    "mcap": 2893.105839,
+    "ev": 1439.275839
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Man InfraConstruction Ltd.",
+    "isin": "INE949H01023",
+    "bseCode": 533169,
+    "nseCode": "MANINFRA",
+    "sector": "Industrials",
+    "industry": "Construction & Engineering - Diversified",
+    "price": 132.85,
+    "change1d": 4.187907,
+    "low52w": 77.12,
+    "high52w": 190.83,
+    "low3y": 77.12,
+    "high3y": 262.8,
+    "low5y": 26.066667,
+    "high5y": 262.8,
+    "lowAllTime": 9.266667,
+    "highAllTime": 262.8,
+    "mcap": 5136.656276125,
+    "ev": 4648.534176125
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Monarch Networth Capital Ltd.",
+    "isin": "INE903D01011",
+    "bseCode": 511551,
+    "nseCode": "MONARCH",
+    "sector": "Financial",
+    "industry": "Financial Services - Diversified",
+    "price": 310.5,
+    "change1d": 0.08058,
+    "low52w": 235.45,
+    "high52w": 398.8,
+    "low3y": 99.45,
+    "high3y": 501.35,
+    "low5y": 29.65,
+    "high5y": 501.35,
+    "lowAllTime": 0.625,
+    "highAllTime": 501.35,
+    "mcap": 2468.41604532,
+    "ev": 1801.83014532
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Nile Ltd.",
+    "isin": "INE445D01013",
+    "bseCode": 530129,
+    "sector": "Materials",
+    "industry": "Lead Ore",
+    "price": 1767.7,
+    "change1d": 4.129359,
+    "low52w": 1605.05,
+    "high52w": 1774,
+    "low3y": 570.1,
+    "high3y": 2798,
+    "low5y": 361.05,
+    "high5y": 2798,
+    "lowAllTime": 4.4,
+    "highAllTime": 2798,
+    "mcap": 510.082848,
+    "ev": 531.045448
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "Nitta Gelatin India Ltd.",
+    "isin": "INE265B01019",
+    "bseCode": 506532,
+    "nseCode": "KERALACHEM",
+    "sector": "Materials",
+    "industry": "Commodity Chemicals - Diversified",
+    "price": 1221.35,
+    "change1d": 1.323212,
+    "low52w": 847.05,
+    "high52w": 1230.95,
+    "low3y": 640,
+    "high3y": 1230.95,
+    "low5y": 174.8,
+    "high5y": 1230.95,
+    "lowAllTime": 6.75,
+    "highAllTime": 1230.95,
+    "mcap": 1093.6756136,
+    "ev": 978.9248136
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Onward Technologies Ltd.",
+    "isin": "INE229A01017",
+    "bseCode": 517536,
+    "nseCode": "ONWARDTEC",
+    "sector": "Technology",
+    "industry": "IT Services & Consulting",
+    "price": 248.1,
+    "change1d": 1.331482,
+    "low52w": 208.25,
+    "high52w": 385,
+    "low3y": 206,
+    "high3y": 740,
+    "low5y": 114.1,
+    "high5y": 740,
+    "lowAllTime": 8.75,
+    "highAllTime": 740,
+    "mcap": 558.03866175,
+    "ev": 533.31696175
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Panama Petrochem Ltd.",
+    "isin": "INE305C01029",
+    "bseCode": 524820,
+    "nseCode": "PANAMAPET",
+    "sector": "Materials",
+    "industry": "Petrochemical",
+    "price": 294.85,
+    "change1d": 0.34031,
+    "low52w": 229,
+    "high52w": 403.9,
+    "low3y": 229,
+    "high3y": 452.5,
+    "low5y": 177.8,
+    "high5y": 452.5,
+    "lowAllTime": 0.313333,
+    "highAllTime": 452.5,
+    "mcap": 1770.64761346,
+    "ev": 1591.46761346
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "Pudumjee Paper Products Ltd.",
+    "isin": "INE865T01018",
+    "bseCode": 539785,
+    "nseCode": "PDMJEPAPER",
+    "sector": "Materials",
+    "industry": "Paper & Paper Products",
+    "price": 87.6,
+    "change1d": 0.470237,
+    "low52w": 65,
+    "high52w": 148.39,
+    "low3y": 34,
+    "high3y": 232.2,
+    "low5y": 22.55,
+    "high5y": 232.2,
+    "lowAllTime": 9.45,
+    "highAllTime": 232.2,
+    "mcap": 825.97005,
+    "ev": 669.70425
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Radhika Jeweltech Ltd.",
+    "isin": "INE583V01021",
+    "bseCode": 540125,
+    "nseCode": "RADHIKAJWE",
+    "sector": "Consumer Discretionary",
+    "industry": "Gems & Jewellery",
+    "price": 65.7,
+    "change1d": -0.740293,
+    "low52w": 50.01,
+    "high52w": 111.5,
+    "low3y": 31,
+    "high3y": 157.36,
+    "low5y": 3.24,
+    "high5y": 157.35,
+    "lowAllTime": 2,
+    "highAllTime": 157.36,
+    "mcap": 784.7,
+    "ev": 822.0511
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Sharda Motor Industries Ltd.",
+    "isin": "INE597I01028",
+    "bseCode": 535602,
+    "nseCode": "SHARDAMOTR",
+    "sector": "Consumer Discretionary",
+    "industry": "Auto Ancillaries",
+    "price": 907.4,
+    "change1d": 0.370555,
+    "low52w": 700,
+    "high52w": 1248,
+    "low3y": 361,
+    "high3y": 1477.95,
+    "low5y": 168.7,
+    "high5y": 1477.95,
+    "lowAllTime": 15.093294,
+    "highAllTime": 1477.95,
+    "mcap": 5201.1381636,
+    "ev": 4295.6190636
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Siyaram Silk Mills Ltd.",
+    "isin": "INE076B01028",
+    "bseCode": 503811,
+    "nseCode": "SIYSIL",
+    "sector": "Consumer Discretionary",
+    "industry": "Apparels & Footwear - Diversified",
+    "price": 607.2,
+    "change1d": 6.610482,
+    "low52w": 433.35,
+    "high52w": 848.8,
+    "low3y": 409.6,
+    "high3y": 1175,
+    "low5y": 202,
+    "high5y": 1175,
+    "lowAllTime": 3.853333,
+    "highAllTime": 1175,
+    "mcap": 2590.40517436,
+    "ev": 2617.38187436
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Styrenix Performance Materials Ltd.",
+    "isin": "INE189B01011",
+    "bseCode": 506222,
+    "nseCode": "STYRENIX",
+    "sector": "Materials",
+    "industry": "Plastic Materials",
+    "price": 2334.2,
+    "change1d": 0.283554,
+    "low52w": 1780,
+    "high52w": 3498,
+    "low3y": 791.85,
+    "high3y": 3523.95,
+    "low5y": 692.1,
+    "high5y": 3523.95,
+    "lowAllTime": 19.15,
+    "highAllTime": 3523.95,
+    "mcap": 4084.876903125,
+    "ev": 4179.586903125
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Suraj Estate Developers Ltd",
+    "isin": "INE843S01025",
+    "bseCode": 544054,
+    "nseCode": "SURAJEST",
+    "sector": "Real Estate",
+    "industry": "Real Estate Development",
+    "price": 244,
+    "change1d": 3.066655,
+    "low52w": 171.3,
+    "high52w": 398.7,
+    "lowAllTime": 168.8,
+    "highAllTime": 847,
+    "mcap": 1125.0632874,
+    "ev": 1539.3082874
+  },
+  {
+    "strategies": [
+      "Ben Graham",
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls",
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "TAAL Enterprises Ltd.",
+    "isin": "INE524T01011",
+    "bseCode": 539956,
+    "sector": "Industrials",
+    "industry": "Air Transport",
+    "price": 2958,
+    "change1d": 0.502854,
+    "low52w": 2874.05,
+    "high52w": 3098,
+    "low3y": 1725,
+    "high3y": 4344,
+    "low5y": 550,
+    "high5y": 4344,
+    "lowAllTime": 84.75,
+    "highAllTime": 4344,
+    "mcap": 916.22012971,
+    "ev": 749.75232971
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Updater Services Ltd",
+    "isin": "INE851I01011",
+    "bseCode": 543996,
+    "nseCode": "UDS",
+    "sector": "Industrials",
+    "industry": "Business Services - Diversified",
+    "price": 159.79,
+    "change1d": 0.934875,
+    "low52w": 125.1,
+    "high52w": 356,
+    "lowAllTime": 125,
+    "highAllTime": 438.6,
+    "mcap": 1059.535038825,
+    "ev": 839.751038825
+  },
+  {
+    "strategies": [
+      "Ben Graham"
+    ],
+    "sourceFiles": [
+      "ben-graham-07-May-2026--1140.xls"
+    ],
+    "name": "Zensar Technologies Ltd.",
+    "isin": "INE520A01027",
+    "bseCode": 504067,
+    "nseCode": "ZENSARTECH",
+    "sector": "Technology",
+    "industry": "IT Services & Consulting",
+    "price": 529.1,
+    "change1d": 0.780952,
+    "low52w": 509.1,
+    "high52w": 894,
+    "low3y": 300.05,
+    "high3y": 985,
+    "low5y": 201.5,
+    "high5y": 985,
+    "lowAllTime": 3.35,
+    "highAllTime": 985,
+    "mcap": 11941.18389046,
+    "ev": 9943.88389046
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Accelya Solutions India Ltd.",
+    "isin": "INE793A01012",
+    "bseCode": 532268,
+    "nseCode": "ACCELYA",
+    "sector": "Technology",
+    "industry": "IT Services & Consulting",
+    "price": 1163.7,
+    "change1d": 0.318966,
+    "low52w": 1012.4,
+    "high52w": 1527,
+    "low3y": 1012.4,
+    "high3y": 2128.25,
+    "low5y": 831.5,
+    "high5y": 2128.25,
+    "lowAllTime": 16.35,
+    "highAllTime": 2128.25,
+    "mcap": 1730.55070034,
+    "ev": 1574.36200034
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Australian Premium Solar (India) Ltd",
+    "isin": "INE0P0001010",
+    "nseCode": "APS",
+    "sector": "Energy & Utilities",
+    "industry": "Solar Electric Utilities",
+    "price": 371.35,
+    "change1d": 2.682151,
+    "low52w": 261,
+    "high52w": 654,
+    "mcap": 729.0864,
+    "ev": 707.3053
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Ashoka Buildcon Ltd.",
+    "isin": "INE442H01029",
+    "bseCode": 533271,
+    "nseCode": "ASHOKA",
+    "sector": "Industrials",
+    "industry": "Construction & Engineering - Diversified",
+    "price": 139.48,
+    "change1d": 1.057818,
+    "low52w": 101,
+    "high52w": 230.8,
+    "low3y": 74.65,
+    "high3y": 319,
+    "low5y": 69,
+    "high5y": 319,
+    "lowAllTime": 27.533333,
+    "highAllTime": 319,
+    "mcap": 3869.769546345,
+    "ev": 5238.256246345
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Canara Robeco Asset Management Company Ltd",
+    "isin": "INE218I01013",
+    "bseCode": 544580,
+    "nseCode": "CRAMC",
+    "sector": "Financial",
+    "industry": "Mutual Funds",
+    "price": 256,
+    "change1d": 0.254553,
+    "low52w": 214.2,
+    "high52w": 353.4,
+    "lowAllTime": 214.2,
+    "highAllTime": 353.55,
+    "mcap": 5076.17062974,
+    "ev": 4614.77862974
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Castrol India Ltd.",
+    "isin": "INE172A01027",
+    "bseCode": 500870,
+    "nseCode": "CASTROLIND",
+    "sector": "Materials",
+    "industry": "Lubricants & Grease",
+    "price": 185.82,
+    "change1d": -0.123623,
+    "low52w": 170.1,
+    "high52w": 232.43,
+    "low3y": 111.8,
+    "high3y": 284.4,
+    "low5y": 99.05,
+    "high5y": 284.4,
+    "lowAllTime": 19.31875,
+    "highAllTime": 284.4,
+    "mcap": 18412.51317816,
+    "ev": 17271.52317816
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Central Mine Planning & Design Institute Ltd",
+    "isin": "INE05HV01027",
+    "bseCode": 544739,
+    "nseCode": "CMPDI",
+    "sector": "Materials",
+    "industry": "Coal & Lignite",
+    "price": 209.28,
+    "change1d": 4.16086,
+    "low52w": 150.16,
+    "high52w": 215.29,
+    "lowAllTime": 150.16,
+    "highAllTime": 215.29,
+    "mcap": 14340.69,
+    "ev": 13260.52
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt",
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls",
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "Coal India Ltd.",
+    "isin": "INE522F01014",
+    "bseCode": 533278,
+    "nseCode": "COALINDIA",
+    "sector": "Materials",
+    "industry": "Coal & Lignite",
+    "price": 468.8,
+    "change1d": -0.297746,
+    "low52w": 368.65,
+    "high52w": 491.25,
+    "low3y": 223.25,
+    "high3y": 544.7,
+    "low5y": 132.75,
+    "high5y": 544.7,
+    "lowAllTime": 109.5,
+    "highAllTime": 544.7,
+    "mcap": 289494.163160825,
+    "ev": 261011.993160825
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Crizac Ltd",
+    "isin": "INE0S4R01014",
+    "bseCode": 544439,
+    "nseCode": "CRIZAC",
+    "sector": "Industrials",
+    "industry": "Other Business Services",
+    "price": 219.28,
+    "change1d": 1.171911,
+    "low52w": 173.35,
+    "high52w": 387.95,
+    "lowAllTime": 173.35,
+    "highAllTime": 387.95,
+    "mcap": 3794.4955125,
+    "ev": 3483.8835125
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Dolat Algotech Ltd.",
+    "isin": "INE966A01022",
+    "bseCode": 505526,
+    "nseCode": "DOLATALGO",
+    "sector": "Financial",
+    "industry": "Other Financial Institutions",
+    "price": 77.18,
+    "change1d": 0.142727,
+    "low52w": 65,
+    "high52w": 111.05,
+    "low3y": 42.01,
+    "high3y": 186.5,
+    "low5y": 39.25,
+    "high5y": 186.5,
+    "lowAllTime": 0.91,
+    "highAllTime": 212.75,
+    "mcap": 1357.312,
+    "ev": 1388.802
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Dynacons Systems & Solutions Ltd.",
+    "isin": "INE417B01040",
+    "bseCode": 532365,
+    "nseCode": "DSSL",
+    "sector": "Technology",
+    "industry": "IT Services & Consulting",
+    "price": 1381,
+    "change1d": 1.32805,
+    "low52w": 781,
+    "high52w": 1395,
+    "low3y": 359.95,
+    "high3y": 1736.9,
+    "low5y": 101.2,
+    "high5y": 1736.9,
+    "lowAllTime": 0,
+    "highAllTime": 1736.9,
+    "mcap": 1736.7645434,
+    "ev": 1684.1092434
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Garuda Construction And Engineering Ltd",
+    "isin": "INE0JVO01026",
+    "bseCode": 544271,
+    "nseCode": "GARUDA",
+    "sector": "Industrials",
+    "industry": "Construction & Engineering - Diversified",
+    "price": 201.81,
+    "change1d": 2.587434,
+    "low52w": 87.5,
+    "high52w": 249.3,
+    "lowAllTime": 76.02,
+    "highAllTime": 249.45,
+    "mcap": 1820.36168223,
+    "ev": 1775.97028223
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Hindustan Zinc Ltd.",
+    "isin": "INE267A01025",
+    "bseCode": 500188,
+    "nseCode": "HINDZINC",
+    "sector": "Materials",
+    "industry": "Zinc Ore",
+    "price": 641.95,
+    "change1d": 1.15821,
+    "low52w": 398,
+    "high52w": 733,
+    "low3y": 284.6,
+    "high3y": 807.7,
+    "low5y": 242.05,
+    "high5y": 807.7,
+    "lowAllTime": 0.57,
+    "highAllTime": 807.7,
+    "mcap": 268096.49055,
+    "ev": 269990.49055
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "ICICI Prudential Asset Management Company Ltd",
+    "isin": "INE346A01027",
+    "nseCode": "ICICIAMC",
+    "sector": "Financial",
+    "industry": "Mutual Funds",
+    "price": 3258.1,
+    "change1d": -1.062828,
+    "low52w": 2530,
+    "high52w": 3597.5,
+    "lowAllTime": 2165,
+    "highAllTime": 3603.45,
+    "mcap": 162744.5028804,
+    "ev": 161192.6228804
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Indian Energy Exchange Ltd.",
+    "isin": "INE022Q01020",
+    "bseCode": 540750,
+    "nseCode": "IEX",
+    "sector": "Financial",
+    "industry": "Exchange Services",
+    "price": 130.69,
+    "change1d": 0.68567,
+    "low52w": 114.6,
+    "high52w": 215.4,
+    "low3y": 114.5,
+    "high3y": 244.4,
+    "low5y": 114.35,
+    "high5y": 318.716667,
+    "lowAllTime": 37.016667,
+    "highAllTime": 318.716667,
+    "mcap": 11574.1717003,
+    "ev": 10283.5406003
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "IIFL Capital Services Ltd",
+    "isin": "INE489L01022",
+    "bseCode": 542773,
+    "nseCode": "IIFLCAPS",
+    "sector": "Financial",
+    "industry": "Wealth Management",
+    "price": 345.8,
+    "change1d": 4,
+    "low52w": 208,
+    "high52w": 411.3,
+    "low3y": 56.1,
+    "high3y": 449,
+    "low5y": 48.2,
+    "high5y": 449,
+    "lowAllTime": 19.05,
+    "highAllTime": 449,
+    "mcap": 10322.503562385,
+    "ev": 6888.445562385
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Infosys Ltd.",
+    "isin": "INE009A01021",
+    "bseCode": 500209,
+    "nseCode": "INFY",
+    "sector": "Technology",
+    "industry": "Software & Services - Diversified",
+    "price": 1166.7,
+    "change1d": -0.042838,
+    "low52w": 1149.8,
+    "high52w": 1728,
+    "low3y": 1149.8,
+    "high3y": 2006.8,
+    "low5y": 1149.8,
+    "high5y": 2006.8,
+    "lowAllTime": 33.049219,
+    "highAllTime": 2006.8,
+    "mcap": 473412.91703067004,
+    "ev": 438261.91703067004
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "KSolves India Ltd.",
+    "isin": "INE0D6I01023",
+    "bseCode": 543599,
+    "nseCode": "KSOLVES",
+    "sector": "Technology",
+    "industry": "Software",
+    "price": 295.3,
+    "change1d": 0.305707,
+    "low52w": 245.75,
+    "high52w": 402,
+    "low3y": 245.75,
+    "high3y": 733.825,
+    "lowAllTime": 6.3125,
+    "highAllTime": 733.825,
+    "mcap": 695.60073,
+    "ev": 694.11663
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "LG Electronics India Ltd.",
+    "isin": "INE324D01010",
+    "bseCode": 544576,
+    "nseCode": "LGEINDIA",
+    "sector": "Consumer Discretionary",
+    "industry": "Household Appliances",
+    "price": 1554,
+    "change1d": -0.880214,
+    "low52w": 1304.1,
+    "high52w": 1749,
+    "lowAllTime": 1140,
+    "highAllTime": 1749,
+    "mcap": 106441.69265148,
+    "ev": 102700.21965148
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Mahindra Holidays & Resorts India Ltd.",
+    "isin": "INE998I01010",
+    "bseCode": 533088,
+    "nseCode": "MHRIL",
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels & Resorts",
+    "price": 244,
+    "change1d": 0.82228,
+    "low52w": 225,
+    "high52w": 382,
+    "low3y": 225,
+    "high3y": 505,
+    "low5y": 138.2,
+    "high5y": 505,
+    "lowAllTime": 81.2,
+    "highAllTime": 505,
+    "mcap": 4892.48097943,
+    "ev": 4880.16547943
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "MPS Ltd.",
+    "isin": "INE943D01017",
+    "bseCode": 532440,
+    "nseCode": "MPSLTD",
+    "sector": "Technology",
+    "industry": "Online Services",
+    "price": 1650,
+    "change1d": 0.658858,
+    "low52w": 1336.1,
+    "high52w": 2975,
+    "low3y": 836.05,
+    "high3y": 3079,
+    "low5y": 505.6,
+    "high5y": 3079,
+    "lowAllTime": 27.25,
+    "highAllTime": 3079,
+    "mcap": 2800.39313736,
+    "ev": 2694.63733736
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Sanofi India Ltd.",
+    "isin": "INE058A01010",
+    "bseCode": 500674,
+    "nseCode": "SANOFI",
+    "sector": "Healthcare",
+    "industry": "Branded Medicines",
+    "price": 3418.9,
+    "change1d": 0.594345,
+    "low52w": 3160,
+    "high52w": 6410,
+    "low3y": 3151.05,
+    "high3y": 9448.18248,
+    "low5y": 3151.05,
+    "high5y": 9448.18248,
+    "lowAllTime": 210.98088,
+    "highAllTime": 9448.18248,
+    "mcap": 7823.38714029,
+    "ev": 7548.48714029
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Sudeep Pharma Ltd",
+    "isin": "INE0QPI01025",
+    "bseCode": 544619,
+    "nseCode": "SUDEEPPHRM",
+    "sector": "Healthcare",
+    "industry": "API / Generic Pharmaceuticals",
+    "price": 675,
+    "change1d": 0.051879,
+    "low52w": 524.05,
+    "high52w": 795,
+    "lowAllTime": 524.05,
+    "highAllTime": 795.8,
+    "mcap": 7617.820013125,
+    "ev": 7700.737013125
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Swaraj Engines Ltd.",
+    "isin": "INE277A01016",
+    "bseCode": 500407,
+    "nseCode": "SWARAJENG",
+    "sector": "Industrials",
+    "industry": "Diesel Engines",
+    "price": 4002,
+    "change1d": 0.562871,
+    "low52w": 3301.3,
+    "high52w": 4720,
+    "low3y": 1737,
+    "high3y": 4725.95,
+    "low5y": 1291.55,
+    "high5y": 4725.95,
+    "lowAllTime": 57.366667,
+    "highAllTime": 4725.95,
+    "mcap": 4831.2723186,
+    "ev": 4637.7808186
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Tata Consultancy Services Ltd.",
+    "isin": "INE467B01029",
+    "bseCode": 532540,
+    "nseCode": "TCS",
+    "sector": "Technology",
+    "industry": "Software & Services - Diversified",
+    "price": 2412.5,
+    "change1d": -0.940297,
+    "low52w": 2346.2,
+    "high52w": 3630.5,
+    "low3y": 2346.2,
+    "high3y": 4592.25,
+    "low5y": 2346.2,
+    "high5y": 4592.25,
+    "lowAllTime": 103.8375,
+    "highAllTime": 4592.25,
+    "mcap": 881130.9436961298,
+    "ev": 834452.9436961298
+  },
+  {
+    "strategies": [
+      "Joel Greenblatt"
+    ],
+    "sourceFiles": [
+      "joel-greenblatt-07-May-2026--1140.xls"
+    ],
+    "name": "Transrail Lighting Ltd",
+    "isin": "INE454P01035",
+    "bseCode": 544317,
+    "nseCode": "TRANSRAILL",
+    "sector": "Energy & Utilities",
+    "industry": "Electricity Distribution",
+    "price": 584.95,
+    "change1d": -0.315269,
+    "low52w": 450.05,
+    "high52w": 855.8,
+    "lowAllTime": 375.05,
+    "highAllTime": 855.8,
+    "mcap": 7879.48610725,
+    "ev": 7901.52610725
+  },
+  {
+    "strategies": [
+      "John Neff",
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls",
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Balmer Lawrie Investments Ltd.",
+    "isin": "INE525F01025",
+    "bseCode": 532485,
+    "sector": "Financial",
+    "industry": "Investment Holding Companies",
+    "price": 77.95,
+    "change1d": 4.673023,
+    "low52w": 71,
+    "high52w": 78,
+    "low3y": 37.99,
+    "high3y": 107.9,
+    "low5y": 35.125,
+    "high5y": 107.9,
+    "lowAllTime": 2,
+    "highAllTime": 107.9,
+    "mcap": 1651.92075898,
+    "ev": 1108.32365898
+  },
+  {
+    "strategies": [
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "Control Print Ltd.",
+    "isin": "INE663B01015",
+    "bseCode": 522295,
+    "nseCode": "CONTROLPR",
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "price": 660,
+    "change1d": 0.053058,
+    "low52w": 517,
+    "high52w": 917.5,
+    "low3y": 517,
+    "high3y": 1080,
+    "low5y": 293,
+    "high5y": 1080,
+    "lowAllTime": 4.033333,
+    "highAllTime": 1080,
+    "mcap": 1054.4184261,
+    "ev": 992.2155261
+  },
+  {
+    "strategies": [
+      "John Neff",
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls",
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Gulf Oil Lubricants India Ltd.",
+    "isin": "INE635Q01029",
+    "bseCode": 538567,
+    "nseCode": "GULFOILLUB",
+    "sector": "Materials",
+    "industry": "Lubricants & Grease",
+    "price": 1008,
+    "change1d": -0.365721,
+    "low52w": 865,
+    "high52w": 1331.9,
+    "low3y": 411.8,
+    "high3y": 1513.55,
+    "low5y": 377.6,
+    "high5y": 1513.55,
+    "lowAllTime": 221,
+    "highAllTime": 1513.55,
+    "mcap": 5007.474623745,
+    "ev": 4378.521223745
+  },
+  {
+    "strategies": [
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "ITC Ltd.",
+    "isin": "INE154A01025",
+    "bseCode": 500875,
+    "nseCode": "ITC",
+    "sector": "Consumer Staples",
+    "industry": "Tobacco Products",
+    "price": 309.9,
+    "change1d": -0.257483,
+    "low52w": 287,
+    "high52w": 444.2,
+    "low3y": 287,
+    "high3y": 471.5,
+    "low5y": 173.715165,
+    "high5y": 471.5,
+    "lowAllTime": 9.413956,
+    "highAllTime": 471.5,
+    "mcap": 389165.28325486,
+    "ev": 368956.68325486
+  },
+  {
+    "strategies": [
+      "John Neff",
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls",
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Jenburkt Pharmaceuticals Ltd.",
+    "isin": "INE354A01013",
+    "bseCode": 524731,
+    "sector": "Healthcare",
+    "industry": "Pharmaceuticals - Diversified",
+    "price": 1184.95,
+    "change1d": 2.958554,
+    "low52w": 944,
+    "high52w": 1410,
+    "low3y": 586.9,
+    "high3y": 1410,
+    "low5y": 445.05,
+    "high5y": 1410,
+    "lowAllTime": 5.35,
+    "highAllTime": 1410,
+    "mcap": 507.926697,
+    "ev": 485.259597
+  },
+  {
+    "strategies": [
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "LIC Housing Finance Ltd.",
+    "isin": "INE115A01026",
+    "bseCode": 500253,
+    "nseCode": "LICHSGFIN",
+    "sector": "Financial",
+    "industry": "Mortgage/Housing Finance",
+    "price": 592,
+    "change1d": 1.692004,
+    "low52w": 458.9,
+    "high52w": 646.5,
+    "low3y": 362.65,
+    "high3y": 827,
+    "low5y": 291.75,
+    "high5y": 827,
+    "lowAllTime": 4.6,
+    "highAllTime": 827,
+    "mcap": 31977.912505,
+    "ev": 298376.762505
+  },
+  {
+    "strategies": [
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "Mastek Ltd.",
+    "isin": "INE759A01021",
+    "bseCode": 523704,
+    "nseCode": "MASTEK",
+    "sector": "Technology",
+    "industry": "IT Services & Consulting",
+    "price": 1700.3,
+    "change1d": 0.448987,
+    "low52w": 1334.2,
+    "high52w": 2818,
+    "low3y": 1334,
+    "high3y": 3375,
+    "low5y": 1334,
+    "high5y": 3669,
+    "lowAllTime": 25.75,
+    "highAllTime": 3669,
+    "mcap": 5254.5140901,
+    "ev": 5187.5540901
+  },
+  {
+    "strategies": [
+      "John Neff",
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls",
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Mayur Uniquoters Ltd.",
+    "isin": "INE040D01038",
+    "bseCode": 522249,
+    "nseCode": "MAYURUNIQ",
+    "sector": "Materials",
+    "industry": "Plastic Materials",
+    "price": 583.9,
+    "change1d": 1.636205,
+    "low52w": 452.8,
+    "high52w": 629.9,
+    "low3y": 434.9,
+    "high3y": 700,
+    "low5y": 319.2,
+    "high5y": 700,
+    "lowAllTime": 0.20125,
+    "highAllTime": 700,
+    "mcap": 2486.792298,
+    "ev": 2301.385798
+  },
+  {
+    "strategies": [
+      "John Neff",
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls",
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Natco Pharma Ltd.",
+    "isin": "INE987B01026",
+    "bseCode": 524816,
+    "nseCode": "NATCOPHARM",
+    "sector": "Healthcare",
+    "industry": "Pharmaceuticals - Diversified",
+    "price": 1162.2,
+    "change1d": 1.052082,
+    "low52w": 775,
+    "high52w": 1174.4,
+    "low3y": 605.05,
+    "high3y": 1639,
+    "low5y": 502,
+    "high5y": 1639,
+    "lowAllTime": 1.6,
+    "highAllTime": 1639,
+    "mcap": 20600.32169805,
+    "ev": 18376.62169805
+  },
+  {
+    "strategies": [
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "Taj GVK Hotels & Resorts Ltd.",
+    "isin": "INE586B01026",
+    "bseCode": 532390,
+    "nseCode": "TAJGVK",
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels & Resorts",
+    "price": 338.5,
+    "change1d": 1.804511,
+    "low52w": 281.35,
+    "high52w": 512.65,
+    "low3y": 208.2,
+    "high3y": 539.95,
+    "low5y": 108.5,
+    "high5y": 539.95,
+    "lowAllTime": 2.4,
+    "highAllTime": 539.95,
+    "mcap": 2082.31664895,
+    "ev": 2012.08824895
+  },
+  {
+    "strategies": [
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "Tanla Platforms Ltd.",
+    "isin": "INE483C01032",
+    "bseCode": 532790,
+    "nseCode": "TANLA",
+    "sector": "Technology",
+    "industry": "Satellite Service Operators",
+    "price": 567.1,
+    "change1d": 0.898497,
+    "low52w": 365.9,
+    "high52w": 766,
+    "low3y": 365.9,
+    "high3y": 1317.95,
+    "low5y": 365.9,
+    "high5y": 2096.75,
+    "lowAllTime": 2.4,
+    "highAllTime": 2096.75,
+    "mcap": 7453.0955758,
+    "ev": 6452.5675758
+  },
+  {
+    "strategies": [
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "Tata Motors Passenger Vehicles Ltd.",
+    "isin": "INE155A01022",
+    "bseCode": 500570,
+    "nseCode": "TMPV",
+    "sector": "Consumer Discretionary",
+    "industry": "Automobile Manufacturers",
+    "price": 358.4,
+    "change1d": 0.069803,
+    "low52w": 294.3,
+    "high52w": 512.244,
+    "low3y": 294.15,
+    "high3y": 811.775925,
+    "low5y": 184.827825,
+    "high5y": 811.775925,
+    "lowAllTime": 7.503193,
+    "highAllTime": 811.775925,
+    "mcap": 131831.195912,
+    "ev": 126297.195912
+  },
+  {
+    "strategies": [
+      "John Neff"
+    ],
+    "sourceFiles": [
+      "john-neff-07-May-2026--1140.xls"
+    ],
+    "name": "Vedanta Ltd.",
+    "isin": "INE205A01025",
+    "bseCode": 500295,
+    "nseCode": "VEDL",
+    "sector": "Materials",
+    "industry": "Diversified Mining",
+    "price": 313.8,
+    "change1d": -0.821745,
+    "low52w": 268.7,
+    "high52w": 795,
+    "low3y": 207.85,
+    "high3y": 795,
+    "low5y": 206,
+    "high5y": 795,
+    "lowAllTime": 0.9275,
+    "highAllTime": 795,
+    "mcap": 123724.67812347999,
+    "ev": 193121.67812347997
+  },
+  {
+    "strategies": [
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Bombay Burmah Trading Corporation Ltd.",
+    "isin": "INE050A01025",
+    "bseCode": 501425,
+    "nseCode": "BBTC",
+    "sector": "Consumer Staples",
+    "industry": "Tea & Coffee",
+    "price": 1552.8,
+    "change1d": -0.04506,
+    "low52w": 1314.6,
+    "high52w": 2155,
+    "low3y": 918,
+    "high3y": 2975,
+    "low5y": 780.65,
+    "high5y": 2975,
+    "lowAllTime": 5.9,
+    "highAllTime": 2975,
+    "mcap": 10838.7158055,
+    "ev": 10718.4130055
+  },
+  {
+    "strategies": [
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Consolidated Construction Consortium Ltd.",
+    "isin": "INE429I01024",
+    "bseCode": 532902,
+    "nseCode": "CCCL",
+    "sector": "Industrials",
+    "industry": "Construction & Engineering - Diversified",
+    "price": 16,
+    "change1d": 0.439422,
+    "low52w": 12.66,
+    "high52w": 28.87,
+    "low3y": 1.25,
+    "high3y": 28.9,
+    "low5y": 0.25,
+    "high5y": 28.9,
+    "lowAllTime": 0.15,
+    "highAllTime": 244,
+    "mcap": 712.134564894,
+    "ev": 620.950164894
+  },
+  {
+    "strategies": [
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Fermenta Biotech Ltd.",
+    "isin": "INE225B01021",
+    "bseCode": 506414,
+    "sector": "Healthcare",
+    "industry": "Branded Medicines",
+    "price": 302.15,
+    "change1d": 0.298755,
+    "low52w": 248.85,
+    "high52w": 330,
+    "low3y": 132.3,
+    "high3y": 449,
+    "low5y": 103.3,
+    "high5y": 449,
+    "lowAllTime": 7.75,
+    "highAllTime": 449,
+    "mcap": 886.75563831,
+    "ev": 924.45713831
+  },
+  {
+    "strategies": [
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Indian Bank",
+    "isin": "INE562A01011",
+    "bseCode": 532814,
+    "nseCode": "INDIANB",
+    "sector": "Financial",
+    "industry": "Banks - Diversified",
+    "price": 863.25,
+    "change1d": -0.415297,
+    "low52w": 546.1,
+    "high52w": 1000.9,
+    "low3y": 267.25,
+    "high3y": 1000.9,
+    "low5y": 112.6,
+    "high5y": 1000.9,
+    "lowAllTime": 41.55,
+    "highAllTime": 1000.9,
+    "mcap": 116748.103053175,
+    "ev": 103339.003053175
+  },
+  {
+    "strategies": [
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "The Jammu & Kashmir Bank Ltd.",
+    "isin": "INE168A01041",
+    "bseCode": 532209,
+    "nseCode": "J&KBANK",
+    "sector": "Financial",
+    "industry": "Banks - Diversified",
+    "price": 139.69,
+    "change1d": 2.045438,
+    "low52w": 87.3,
+    "high52w": 145,
+    "low3y": 53.05,
+    "high3y": 152.5,
+    "low5y": 23.8,
+    "high5y": 152.5,
+    "lowAllTime": 2.63,
+    "highAllTime": 199.5,
+    "mcap": 15080.693830785,
+    "ev": 7680.391730785
+  },
+  {
+    "strategies": [
+      "Peter Lynch",
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "peter-lynch-07-May-2026--1140.xls",
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Mishtann Foods Ltd.",
+    "isin": "INE094S01041",
+    "bseCode": 539594,
+    "sector": "Consumer Staples",
+    "industry": "Crop Farming",
+    "price": 4.69,
+    "change1d": 0.643777,
+    "low52w": 2.97,
+    "high52w": 7.79,
+    "low3y": 2.97,
+    "high3y": 26.355146,
+    "low5y": 1.964204,
+    "high5y": 26.355146,
+    "lowAllTime": 1.292894,
+    "highAllTime": 36.026988,
+    "mcap": 502.167612798,
+    "ev": 548.310806998
+  },
+  {
+    "strategies": [
+      "Peter Lynch"
+    ],
+    "sourceFiles": [
+      "peter-lynch-07-May-2026--1140.xls"
+    ],
+    "name": "Shree Rama Multi-Tech Ltd.",
+    "isin": "INE879A01019",
+    "bseCode": 532310,
+    "nseCode": "SHREERAMA",
+    "sector": "Materials",
+    "industry": "Containers & Packaging - Diversified",
+    "price": 49.5,
+    "change1d": 3.926097,
+    "low52w": 31.05,
+    "high52w": 71.99,
+    "low3y": 9.308318,
+    "high3y": 71.99,
+    "low5y": 7.166968,
+    "high5y": 71.99,
+    "lowAllTime": 0,
+    "highAllTime": 164.315853,
+    "mcap": 632.2233567,
+    "ev": 661.0593567
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Alembic Ltd.",
+    "isin": "INE426A01027",
+    "bseCode": 506235,
+    "nseCode": "ALEMBICLTD",
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "price": 93.37,
+    "change1d": 0.31156,
+    "low52w": 70.46,
+    "high52w": 125.54,
+    "low3y": 62.65,
+    "high3y": 169,
+    "low5y": 55.2,
+    "high5y": 169,
+    "lowAllTime": 0.576015,
+    "highAllTime": 169,
+    "mcap": 2391.409164164,
+    "ev": 2346.391664164
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Ambika Cotton Mills Ltd.",
+    "isin": "INE540G01014",
+    "bseCode": 531978,
+    "nseCode": "AMBIKCO",
+    "sector": "Consumer Discretionary",
+    "industry": "Yarn",
+    "price": 1667.6,
+    "change1d": 0.950421,
+    "low52w": 1101,
+    "high52w": 1700,
+    "low3y": 1100.6,
+    "high3y": 2180,
+    "low5y": 1074.95,
+    "high5y": 2830,
+    "lowAllTime": 27,
+    "highAllTime": 2830,
+    "mcap": 948.06,
+    "ev": 791.7764
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Andhra Paper Ltd.",
+    "isin": "INE435A01051",
+    "bseCode": 502330,
+    "nseCode": "ANDHRAPAP",
+    "sector": "Materials",
+    "industry": "Paper & Paper Products",
+    "price": 68.5,
+    "change1d": 0.602144,
+    "low52w": 58,
+    "high52w": 90,
+    "low3y": 57.03,
+    "high3y": 135,
+    "low5y": 40.22,
+    "high5y": 135,
+    "lowAllTime": 5.350915,
+    "highAllTime": 135,
+    "mcap": 1342.63651664,
+    "ev": 868.14041664
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Beekay Steel Industries Ltd.",
+    "isin": "INE213D01015",
+    "bseCode": 539018,
+    "sector": "Materials",
+    "industry": "Iron & Steel",
+    "price": 431.05,
+    "change1d": -0.196805,
+    "low52w": 408.1,
+    "high52w": 471.85,
+    "low3y": 320,
+    "high3y": 845,
+    "low5y": 301.3,
+    "high5y": 845,
+    "lowAllTime": 37.65,
+    "highAllTime": 845,
+    "mcap": 821.24255912,
+    "ev": 1056.47095912
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "GFL Ltd.",
+    "isin": "INE538A01037",
+    "bseCode": 500173,
+    "nseCode": "GFLLIMITED",
+    "sector": "Materials",
+    "industry": "Diversified Chemicals",
+    "price": 48.59,
+    "change1d": 0.434064,
+    "low52w": 37.25,
+    "high52w": 81,
+    "low3y": 37.07,
+    "high3y": 125.69,
+    "low5y": 37.07,
+    "high5y": 125.69,
+    "lowAllTime": 0.204562,
+    "highAllTime": 125.69,
+    "mcap": 531.4543,
+    "ev": 509.8038
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Gujarat Narmada Valley Fertilizers & Chemicals Ltd.",
+    "isin": "INE113A01013",
+    "bseCode": 500670,
+    "nseCode": "GNFC",
+    "sector": "Materials",
+    "industry": "Fertilisers",
+    "price": 497.45,
+    "change1d": -0.180596,
+    "low52w": 365,
+    "high52w": 573.75,
+    "low3y": 364.85,
+    "high3y": 814.9,
+    "low5y": 313.05,
+    "high5y": 912,
+    "lowAllTime": 18.1,
+    "highAllTime": 912,
+    "mcap": 7334.544191945,
+    "ev": 4507.824191945
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Ind-Swift Laboratories Ltd.",
+    "isin": "INE915B01019",
+    "bseCode": 532305,
+    "nseCode": "INDSWFTLAB",
+    "sector": "Healthcare",
+    "industry": "API / Generic Pharmaceuticals",
+    "price": 143.64,
+    "change1d": -0.38835,
+    "low52w": 68.72,
+    "high52w": 156.8,
+    "low3y": 63.4,
+    "high3y": 186,
+    "low5y": 51.1,
+    "high5y": 186,
+    "lowAllTime": 12.5,
+    "highAllTime": 297.35,
+    "mcap": 1254.35408031,
+    "ev": 819.69068031
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "IST Ltd.",
+    "isin": "INE684B01029",
+    "bseCode": 508807,
+    "sector": "Consumer Discretionary",
+    "industry": "Auto Ancillaries",
+    "price": 692.95,
+    "change1d": 0.398435,
+    "low52w": 518,
+    "high52w": 1021.5,
+    "low3y": 452.25,
+    "high3y": 1128.2,
+    "low5y": 365,
+    "high5y": 1128.2,
+    "lowAllTime": 21,
+    "highAllTime": 1128.2,
+    "mcap": 805.05701024,
+    "ev": 741.88621024
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Polyplex Corporation Ltd.",
+    "isin": "INE633B01018",
+    "bseCode": 524051,
+    "nseCode": "POLYPLEX",
+    "sector": "Materials",
+    "industry": "Other Packaging Materials",
+    "price": 942.75,
+    "change1d": -0.7109,
+    "low52w": 740,
+    "high52w": 1398,
+    "low3y": 740,
+    "high3y": 1644.3,
+    "low5y": 740,
+    "high5y": 2870.2,
+    "lowAllTime": 2.075,
+    "highAllTime": 2870.2,
+    "mcap": 2966.43069669,
+    "ev": 2986.60129669
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Sree Rayalaseema Hi-Strength Hypo Ltd.",
+    "isin": "INE917H01012",
+    "bseCode": 532842,
+    "nseCode": "SRHHYPOLTD",
+    "sector": "Materials",
+    "industry": "Commodity Chemicals - Diversified",
+    "price": 545.05,
+    "change1d": 4.93839,
+    "low52w": 382.4,
+    "high52w": 716.5,
+    "low3y": 380.95,
+    "high3y": 943.95,
+    "low5y": 269.1,
+    "high5y": 951.9,
+    "lowAllTime": 10.8,
+    "highAllTime": 951.9,
+    "mcap": 893.25728484,
+    "ev": 521.18338484
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Satia Industries Ltd.",
+    "isin": "INE170E01023",
+    "bseCode": 539201,
+    "nseCode": "SATIA",
+    "sector": "Materials",
+    "industry": "Paper & Paper Products",
+    "price": 71.64,
+    "change1d": 3.316989,
+    "low52w": 50.8,
+    "high52w": 97.5,
+    "low3y": 50.62,
+    "high3y": 155,
+    "low5y": 50.62,
+    "high5y": 164.35,
+    "lowAllTime": 1.25,
+    "highAllTime": 164.35,
+    "mcap": 693.1,
+    "ev": 839.6775
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Seshasayee Paper and Boards Ltd.",
+    "isin": "INE630A01024",
+    "bseCode": 502450,
+    "nseCode": "SESHAPAPER",
+    "sector": "Materials",
+    "industry": "Paper & Paper Products",
+    "price": 271.6,
+    "change1d": 1.154562,
+    "low52w": 211.59,
+    "high52w": 318,
+    "low3y": 211.59,
+    "high3y": 421.85,
+    "low5y": 133.6,
+    "high5y": 421.85,
+    "lowAllTime": 2.41,
+    "highAllTime": 421.85,
+    "mcap": 1695.2716032,
+    "ev": 1104.2016032
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Sunflag Iron And Steel Company Ltd.",
+    "isin": "INE947A01014",
+    "bseCode": 500404,
+    "nseCode": "SUNFLAG",
+    "sector": "Materials",
+    "industry": "Iron & Steel",
+    "price": 418.5,
+    "change1d": 5.508635,
+    "low52w": 192.15,
+    "high52w": 428,
+    "low3y": 138.75,
+    "high3y": 428,
+    "low5y": 57.1,
+    "high5y": 428,
+    "lowAllTime": 1.6,
+    "highAllTime": 428,
+    "mcap": 7160.11866904,
+    "ev": 7572.46866904
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "TGV SRACC Ltd.",
+    "isin": "INE284B01028",
+    "bseCode": 507753,
+    "nseCode": "SREERAYALK",
+    "sector": "Materials",
+    "industry": "Diversified Chemicals",
+    "price": 109.25,
+    "change1d": 1.675198,
+    "low52w": 78.1,
+    "high52w": 142.25,
+    "low3y": 74.19,
+    "high3y": 142.25,
+    "low5y": 29.85,
+    "high5y": 182,
+    "lowAllTime": 2.25,
+    "highAllTime": 182,
+    "mcap": 1150.679901,
+    "ev": 1385.288501
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "Transpek Industry Ltd.",
+    "isin": "INE687A01016",
+    "bseCode": 506687,
+    "nseCode": "TRANSPEK",
+    "sector": "Materials",
+    "industry": "Diversified Chemicals",
+    "price": 1195,
+    "change1d": 0.750358,
+    "low52w": 1125,
+    "high52w": 1219,
+    "low3y": 864,
+    "high3y": 2287,
+    "low5y": 864,
+    "high5y": 2695,
+    "lowAllTime": 6,
+    "highAllTime": 2695,
+    "mcap": 665.716041265,
+    "ev": 601.107741265
+  },
+  {
+    "strategies": [
+      "Walter Schloss"
+    ],
+    "sourceFiles": [
+      "walter-schloss-07-May-2026--1140.xls"
+    ],
+    "name": "West Coast Paper Mills Ltd.",
+    "isin": "INE976A01021",
+    "bseCode": 500444,
+    "nseCode": "WSTCSTPAPR",
+    "sector": "Materials",
+    "industry": "Paper & Paper Products",
+    "price": 525.8,
+    "change1d": -0.539109,
+    "low52w": 375,
+    "high52w": 583,
+    "low3y": 375,
+    "high3y": 815,
+    "low5y": 194,
+    "high5y": 815,
+    "lowAllTime": 7.21,
+    "highAllTime": 815,
+    "mcap": 3497.2896786,
+    "ev": 2699.4498786
+  }
+]
